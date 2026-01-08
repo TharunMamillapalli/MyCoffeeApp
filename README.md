@@ -33,22 +33,22 @@ This project is developed as a **personal portfolio project** to demonstrate mod
 
 ## 🚀 Screenshots
 
-### Welcome & Home
-<img src="screenshots/Screenshot_1.png" width="250"/>  
-<img src="screenshots/Screenshot_2.png" width="250"/>
 
-### Product Details
-<img src="screenshots/Screenshot_3.png" width="250"/>
-
-### Cart & Favorites
-<img src="screenshots/Screenshot_4.png" width="250"/>  
-<img src="screenshots/Screenshot_5.png" width="250"/>
+<p align="center">
+  <img src="screenshots/Screenshot_1.png" width="160" style="margin-right:12px;"/>
+  <img src="screenshots/Screenshot_2.png" width="160" style="margin-right:12px;"/>
+  <img src="screenshots/Screenshot_3.png" width="160" style="margin-right:12px;"/>
+  <img src="screenshots/Screenshot_4.png" width="160" style="margin-right:12px;"/>
+  <img src="screenshots/Screenshot_5.png" width="160"/>
+</p>
 
 ---
 
 ## 🎥 Demo Video
 
-<img src="screenshots/demo.gif" width="600"/>
+<p align="center">
+  <img src="screenshots/demo.gif" width="250"/>
+</p>
 
 ---
 
